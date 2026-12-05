@@ -1,4 +1,4 @@
-# Completed faculty closeout package — M5, M9, M10 (2026-11-05/06)
+# Technical milestone summary — M5, M9, M10 (2026-11-05/06)
 
 ## Milestone status
 
@@ -30,4 +30,4 @@
 
 **Scope for faculty discussion:** Independent problem formulation, reproducible physical experiments, critical-path analysis, prospective algorithms and transparent failure analysis; not an accepted paper, novel RAM generator, generalized selector or full-chip tapeout signoff.
 
-**Next research step:** Evaluate whether an independently tested predictor method is warranted; do not retune on the frozen test set.
+**Next research step:** Evaluate whether a new, independently tested predictor method is warranted; no further tuning on the frozen test set should be presented as prospective evidence.

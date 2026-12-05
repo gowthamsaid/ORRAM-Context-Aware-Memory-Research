@@ -41,8 +41,7 @@ The following documents record decisions **at their respective stages**. An earl
 
 ## 4. Technical milestone summary
 
-
-- [M5/M9/M10 closeout milestone index](M5_M9_M10_FACULTY_CLOSEOUT_INDEX.md)
+- [M5/M9/M10 technical milestone index](M5_M9_M10_FACULTY_CLOSEOUT_INDEX.md)
 
 ## 5. Outside the documents directory
 
